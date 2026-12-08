@@ -1,7 +1,7 @@
 /*! (c) 2026 Kuba Di Quattro. SAFE scroll stage — rights reserved. No reproduction, no adaptation, no text and data mining (Art. 4(3) Dir. (EU) 2019/790). LICENSE.txt */
-/* SAFE stage: the project's exported vessel and stent-graft meshes,
-   rendered live and choreographed by scroll progress (0..1).
-   Mesh data comes from assets/safe-mesh.js (tools/build_mesh.py). */
+/* SAFE stage: a synthetic, procedurally generated aorta and stent-graft
+   (no patient or project data), rendered live and choreographed by scroll progress (0..1).
+   Mesh data comes from assets/safe-mesh.js (tools/synth_vessel.py, kept outside the site repo). */
 (function () {
   'use strict';
   const { M, program, buffer, attribute, context, fit, hex } = window.GL;
